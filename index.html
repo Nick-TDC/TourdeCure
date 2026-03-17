@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+
+html, body {
+  margin:0;
+  height:100%;
+  overflow:hidden;
+  background:black;
+}
+
+.video-container {
+  position:fixed;
+  top:50%;
+  left:50%;
+  min-width:100%;
+  min-height:100%;
+  width:auto;
+  height:auto;
+  transform:translate(-50%, -50%);
+}
+
+iframe {
+  width:177.77vh; /* 16:9 aspect ratio */
+  height:100vh;
+  min-width:100vw;
+  min-height:56.25vw;
+  border:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="video-container">
+<iframe src="https://player.vimeo.com/video/734249296?autoplay=1&muted=1&loop=1&background=1&autopause=0"></iframe>
+</div>
+
+</body>
+</html>
